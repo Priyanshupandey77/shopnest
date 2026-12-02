@@ -140,6 +140,14 @@ ShopNest is deployed on Vercel.
 
 **Live Website:** [https://shopnest-ecru-three.vercel.app/](https://shopnest-ecru-three.vercel.app/)
 
+## 📸 Screenshots
+
+### Desktop View
+![ShopNest Desktop](./screenshots/desktop/desktop-home.png)
+
+### Mobile View
+![ShopNest Mobile](./screenshots/mobile/mobile-home.png)
+
 ## 👨‍💻 Author
 
 **Priyanshu Kumar Pandey**
