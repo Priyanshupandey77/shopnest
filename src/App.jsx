@@ -29,6 +29,32 @@ function getStoredValue(key, fallbackValue) {
   }
 }
 
+function ScrollToSection() {
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash) {
+      const sectionId = location.hash.substring(1);
+
+      setTimeout(() => {
+        const section = document.getElementById(sectionId);
+
+        section?.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        });
+      }, 100);
+    } else {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+    }
+  }, [location.key]);
+
+  return null;
+}
+
 function App() {
   const [cart, setCart] = useState(() => getStoredValue("shopnest-cart", []));
 
@@ -108,32 +134,6 @@ function App() {
   );
 
   const cartCount = cart.reduce((total, item) => total + item.quantity, 0);
-
-  function ScrollToSection() {
-    const location = useLocation();
-
-    useEffect(() => {
-      if (location.hash) {
-        const sectionId = location.hash.substring(1);
-
-        setTimeout(() => {
-          const section = document.getElementById(sectionId);
-
-          section?.scrollIntoView({
-            behavior: "smooth",
-            block: "start",
-          });
-        }, 100);
-      } else {
-        window.scrollTo({
-          top: 0,
-          behavior: "smooth",
-        });
-      }
-    }, [location.key]);
-
-    return null;
-  }
 
   return (
     <BrowserRouter>
