@@ -143,10 +143,10 @@ ShopNest is deployed on Vercel.
 ## 📸 Screenshots
 
 ### Desktop View
-![ShopNest Desktop](./screenshots/desktop/desktop-home.png)
+![ShopNest Desktop](./screenshots/desktop)
 
 ### Mobile View
-![ShopNest Mobile](./screenshots/mobile/mobile-home.png)
+![ShopNest Mobile](./screenshots/mobile)
 
 ## 👨‍💻 Author
 
